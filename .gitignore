@@ -1,0 +1,10 @@
+# Local agent/editor state
+.agents/
+
+# Build/cache directories
+.gocache/
+.pnpm-store/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

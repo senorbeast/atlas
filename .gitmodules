@@ -1,0 +1,6 @@
+[submodule "atlas-backend"]
+	path = atlas-backend
+	url = git@github.com:senorbeast/atlas-backend.git
+[submodule "atlas-mutli-game"]
+	path = atlas-mutli-game
+	url = https://github.com/senorbeast/atlas-mutli-game.git
